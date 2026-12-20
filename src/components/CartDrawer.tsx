@@ -153,7 +153,7 @@ export function CartDrawer({
                         src={item.image}
                         alt={item.name}
                         fallbackLabel={item.brand}
-                        className="w-12 h-12 sm:w-14 sm:h-14 object-contain rounded-sm bg-surface-container-low shrink-0"
+                        className="w-12 h-12 sm:w-14 sm:h-14 object-cover rounded-md bg-surface-container-low shrink-0"
                       />
                       <div className="flex-1 min-w-0 flex flex-col">
                         <span className="font-title text-sm sm:text-title-md text-on-surface truncate">

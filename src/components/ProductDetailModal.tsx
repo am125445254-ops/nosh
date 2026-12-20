@@ -44,13 +44,13 @@ export function ProductDetailModal({
         </button>
 
         {/* Image Column */}
-        <div className="md:col-span-5 bg-surface-container-low rounded-xl p-4 sm:p-gutter-lg flex items-center justify-center relative min-h-[190px] sm:min-h-[260px]">
+        <div className="md:col-span-5 bg-surface-container-low rounded-xl overflow-hidden flex items-center justify-center relative min-h-[220px] sm:min-h-[280px]">
           {product.discountPercent > 0 ? (
-            <span className="absolute top-3 right-3 font-label text-label-sm text-on-accent bg-accent px-gutter-sm py-1 rounded-full tabular-nums">
+            <span className="absolute top-3 right-3 z-10 font-label text-label-sm text-on-accent bg-accent px-gutter-sm py-1 rounded-full tabular-nums">
               {formatPercent(product.discountPercent)} تخفیف
             </span>
           ) : (
-            <span className="absolute top-3 right-3 font-label text-label-sm text-on-success bg-success px-gutter-sm py-1 rounded-full">
+            <span className="absolute top-3 right-3 z-10 font-label text-label-sm text-on-success bg-success px-gutter-sm py-1 rounded-full">
               موجود
             </span>
           )}
@@ -58,7 +58,7 @@ export function ProductDetailModal({
             src={product.image}
             alt={product.name}
             fallbackLabel={product.name}
-            className="w-40 h-40 sm:w-56 sm:h-56 object-contain"
+            className="w-full h-full object-cover"
           />
         </div>
 

@@ -141,14 +141,14 @@ export function ProductShowcase({
                     <button
                       type="button"
                       onClick={() => onSelectProduct(product)}
-                      className="w-full bg-surface-container-low rounded-lg p-3 sm:p-gutter-md flex items-center justify-center h-44 sm:h-52 overflow-hidden focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+                      className="w-full bg-surface-container-low rounded-lg flex items-center justify-center h-48 sm:h-56 overflow-hidden focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
                       aria-label={`مشاهده جزئیات ${product.name}`}
                     >
                       <SafeImage
                         src={product.image}
                         alt={product.name}
                         fallbackLabel={product.name}
-                        className="w-36 h-36 sm:w-44 sm:h-44 object-contain transition-transform duration-surface-enter group-hover:scale-105"
+                        className="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105"
                       />
                     </button>
 

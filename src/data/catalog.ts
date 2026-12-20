@@ -1,34 +1,35 @@
+import heroBeveragesImg from '../assets/images/hero_beverages_1797732346026.jpg';
+import prodNescafeGoldImg from '../assets/images/prod_nescafe_gold_1797732346554.jpg';
+import prodTorabikaCappuccinoImg from '../assets/images/prod_torabika_cappuccino_1797732346413.jpg';
+import prodRedbullClassicImg from '../assets/images/prod_redbull_classic_1797732347062.jpg';
+import prodHypeEnergyImg from '../assets/images/prod_hype_energy_1797732347113.jpg';
+import prodIcedMochaBottleImg from '../assets/images/prod_iced_mocha_bottle_1797732347542.jpg';
 import type { ArticleData, BrandItem, CategoryInfo, Product, ReviewItem } from '../types';
 
-export const HERO_IMAGE =
-  'https://lh3.googleusercontent.com/aida/ALJJyrBe13EN9Sf5TVNlggYvC-LX0YTu0Fyp-a0yDwzdUm-VLBkSqa_XG8QuqZ7fRtF7zEkdi2qr_pxaLD3258rKGCysBy6dOzvOMiiAyu2fjZByKrVC2_eOIS4QtnbkEqOPX09-LcLhB_rTvtzky64O6HHtVHFEK7eGfuceTWwwYW0lb0S-erT1UYd48otTLtgN2iPTtm7cq-9uFD0mmHXCT8A0r4v9L1XJg1GDUpq2lQM5gQR2CU0QdeQ';
+export const HERO_IMAGE = heroBeveragesImg;
 
-export const WHOLESALE_BANNER_IMAGE =
-  'https://lh3.googleusercontent.com/aida/ALJJyrBJy5SF7p0aUbJ6q64_jtdt9a6lV1Iu6mfVSdBh3hOwvKUw-523sj0NJaIVi3v_-0Jim-Ll838jpVax2dmVbrnYRGE_t8IBzb6tQku_gG24g6iypjwHjKTNq5lrMEWNqL9-55xDICcLXsVeIuYdPOS_U2QrHUZAaH9VMrcYYzFf2o_NL-f_k8aL85WvDgGXX30DiIO3MT1Qm4Y7L3TExZTv2cVrkfrjY3NIo13Pqo_Em368DUlb9vfNQQ';
+export const WHOLESALE_BANNER_IMAGE = heroBeveragesImg;
 
 export const CATEGORIES: CategoryInfo[] = [
   {
     id: 'hot',
     title: 'نوشیدنی‌های گرم',
-    description: 'کاپوچینو، نسکافه گلد، قهوه فوری، هات‌چاکلت، لاته، موکا و کافی‌میکس',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrDqP1FzV-P2op47YQd2kCC_qn-rp3S9CPqGLHdKr51glH5AsfA6Qjt7kG4rFortGPLhTHhKRxfHlGAgPuZmZfk2_wWLfTMMIVKgxfksKi40agLCiB5ZhllPwBnLBIr28yDEfnV3jy36jSk5cqdcbyyQHqjk5FivdZxiCwlYv3QzUoJOjhKan5Ogq0VnR2sirr6XUHBPEssOGYwaPpVkEqgQeE24oz4DjGGHb9qgQnOEtxdi2RkS600',
+    description: 'کاپوچینو، نسکافه گلد، قهوه فوری، لاته، موکا و کافی‌میکس',
+    image: prodTorabikaCappuccinoImg,
     alt: 'نوشیدنی‌های گرم نوشینو',
   },
   {
     id: 'cold',
     title: 'نوشیدنی‌های سرد',
     description: 'آیس‌کافی، آیس‌کاپوچینو، قهوه سرد آماده، نوشیدنی‌های میوه‌ای و خنک',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrA4GLjvoazpGiS0a0DsOKyvtCQULaaiQfCcNubKk8xwN1TIlFgcaPu9Y7Sy5xlgC4YbahvdMgrf9XR_e-7XCzcLje1ncCgbSkiOljXBTHkPWlrr9-yr4daDWVsYfB0ldJrTdXlmeEuDscMd23CJQeQDBcDNpgGmhTcQj9q7P471vFlA9QvFFC4a3qOMC1ApBeimlsuxea86Pi_zXM9CtHxGUQls169ZVKeMJMEIk4X6Himz-zrnAUIu2w',
+    image: prodIcedMochaBottleImg,
     alt: 'نوشیدنی‌های سرد نوشینو',
   },
   {
     id: 'energy',
     title: 'نوشیدنی‌های انرژی‌زا',
     description: 'ردبول، هایپ، طعم‌های متنوع انرژی‌زا و بسته‌های چندتایی اقتصادی',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrA68q7m29Fx5NGzy0X_MdaSikd_PyRdQhPAG9Qp592Ds6NnVKcnvQcxowUYD-opgIPZGiaDhAchi55BL8CplkMjBlie-PglUz_gOGaAhofZsnn4U_Jk46sjRgAyKych9AATXov_GATeUftak_WNL5chEvLmF_4EsazLj-_GoSrLNb138cOV7zzgQw02AcPiAI6ijZN3UyN5cY0hY6VkBX2c3aVmQFnr2guLAGb4rItOPPdNNIzQ26-u5WU6',
+    image: prodRedbullClassicImg,
     alt: 'نوشیدنی‌های انرژی‌زا نوشینو',
   },
 ];
@@ -46,8 +47,7 @@ export const PRODUCTS: Product[] = [
     discountPercent: 15,
     rating: '۴.۹',
     stock: true,
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrDyIKaHfabzDTuqszCRZzl_eBFHzzmIUlIKc1-uc8Onph5VEu-KdYA1v_eWHlIjZutfiqNtYKhGqurnHiQrCNUJnX9TLfqeap13kwGS0gl4TojZF8llEyVGRHzpfY3f4ah9yaB2ibX7K9j7XVn0WWdWGR-9Qb81RmAtUwFV2BueuPa4Wl3vzgc4L0yepfyOYTJYM2GsCHZRSlEBIfQz7teIpsIWarYdKTSBBt5E-IhTjwjWSh5TsSz0oabU',
+    image: prodNescafeGoldImg,
     description:
       'ترکیبی متعادل از دانه‌های عربیکا و روبوستا با روش خشک‌کردن انجمادی برای حفظ عطر و طعم طبیعی قهوه دم‌آوری‌شده.',
     origin: 'ساخت آلمان (بسته‌بندی اورجینال)',
@@ -66,8 +66,7 @@ export const PRODUCTS: Product[] = [
     discountPercent: 14,
     rating: '۴.۸',
     stock: true,
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrDVstJ2vJsmLc0i5ojf5-oPF86T901-gDg0OZdDqonmEMc2Gr_xBZ7-FEyUaDaMvVHlNH5WI07szSCoXTQ5dyzTKmWXu4yu30SBVnHhWW92W3HSl9RafPhFLoeMMaDvURqwz-yORgT1d_7Qo2ivKqYIR5sNtMrKHfTP9h9bQlDsGlUdp1RDR7T7U62Ij-5rYuLFEEV9HYmoOjyAzzVEikFAYx77JUlCOuJ2YDWj4mscJVXlh0Dghp4xFr81KlrbUHr6',
+    image: prodTorabikaCappuccinoImg,
     description:
       'کاپوچینوی کلاسیک با فوم غلیظ و ساشه مجزای گرانول شکلات تلخ روی هر فنجان؛ ایده‌آل برای مصرف خانگی و اداری.',
     origin: 'ساخت اندونزی',
@@ -86,8 +85,7 @@ export const PRODUCTS: Product[] = [
     discountPercent: 15,
     rating: '۴.۹',
     stock: true,
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrCm7AmSpUt_14ujoqN_HtdUloItOfMbKQbgdBsdj6sR0jEKzGFD8nNsPtHK2myeFI12HLsM7epwwlJAvsQbQ58cY0M5uM8Xuh0LximbZyCIiPUFaCb8FJm9JblctPewxzktM-QgVDFKv3NeeQTdemav83KJWE9Sk2Ajp4G-Yccfzq03ygOvKIeeJImOEYAmXhH9P7zuygMUBn4j7TCy_n__8697Phwo0NI4HVgJplDZ1zMvLdthKkJpo5hYG5os',
+    image: prodRedbullClassicImg,
     description:
       'نوشیدنی انرژی‌زای اصیل با کافئین، تورین و ویتامین‌های گروه B برای افزایش تمرکز و انرژی در طول روز و تمرین.',
     origin: 'ساخت اتریش',
@@ -106,8 +104,7 @@ export const PRODUCTS: Product[] = [
     discountPercent: 12,
     rating: '۴.۶',
     stock: true,
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrC4Zq9HIxgoaoQLve21Sv27WpHGmoR7NPL_Lrmf8N9-IcRln2BPXcJsnXvkoriqII2jVIvxF42UNZYl_Dga8CaGiYoEsFKm9rGlYoDgWTpnDjV7rsnRDlUvwCnYgHUtHVY8R80o36cKf4JoaRYCifDyFYceag1Ug4JTF6vIswSMof5d_195MjI0sFaioLyve2PCtJK0GxCSJjG8DjyL3KyTQUX8FTGTZ6f73QXWOMH2R0G6kQ71nUqSq7Y',
+    image: prodHypeEnergyImg,
     description:
       'فرمول کلاسیک MFP با طعم ملایم و گاز متعادل، حاوی ویتامین‌های B3، B5، B6 و B12 برای انرژی پایدار.',
     origin: 'تولید تحت لیسانس',
@@ -126,8 +123,7 @@ export const PRODUCTS: Product[] = [
     discountPercent: 11,
     rating: '۴.۸',
     stock: true,
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrAdGxy9_8_rmrlYbO31T7GQIXAv5BO7e7ZJtgnALf8Cjvhm-cdE7ZHsbdq-epAsn0brJuHUc6sUkUbgvRDFNicoP2TkyJ1OaxGp3Cu_LAFDMrLOofxPYBnrweKWca2IP286kdDJcL2tSQ7m7ggoJxv_v19EgCBlg9kedq9-qq0hiAPDqWmcUSBI_1ie7Jxrg5nvrBFwpfYjsztqfHZaqTfyiIoEB5dc-NNNuhnH4bpHClvMb8RwjzJJRMXw4YmApA',
+    image: prodIcedMochaBottleImg,
     description:
       'ترکیب خنک و مخملی اسپرسوی ایتالیایی لاواتزا با شیر تازه و عصاره کاکائو در بطری شیشه‌ای قابل حمل.',
     origin: 'ساخت ایتالیا',
@@ -163,8 +159,7 @@ export const FEATURED_ARTICLE: ArticleData = {
   title: 'تفاوت قهوه گلد با اسپرسو فوری و روش درست آماده‌سازی',
   summary:
     'آشنایی با دمای استاندارد آب، نسبت پودر به آب و رازهای داشتن فوم غلیظ در خانه بدون دستگاه اسپرسوساز.',
-  image:
-    'https://lh3.googleusercontent.com/aida/ALJJyrCWWqXlkMShMZ9MdW8HgrrEp4AFSET8x68Vi69jshSZDgycdVqQipPMutFaVS7lGV3xSLbLwHxAtq4_9Y_HIeCIAnwQumGKjdjpfoYm_E8hK2LjcFBQHhAg7ufdw_OS-pMiT9G180_9QfvvkJw1eaUPOCR4l9O2EqUysHCxnoCom48RQZ06Ql-uBNOWDI3p4hcp2R3Gv06BGbLR0KE1BKeHsaHi_9CumEclEp7p73qK6P-GpNIWLfNQS4ku',
+  image: prodNescafeGoldImg,
   alt: 'راهنمای انتخاب و دم‌آوری قهوه',
   readTime: '۴ دقیقه مطالعه',
   sections: [
